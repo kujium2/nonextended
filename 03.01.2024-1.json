@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Jacobson",
+    "age": 24,
+    "address": {
+        "street": "Ortega Course",
+        "city": "New Danielfurt",
+        "state": "Oregon",
+        "zip": "91278"
+    },
+    "contact": {
+        "phone": "313-737-0887x6325",
+        "servicePhone": "800160454"
+    },
+    "birthday": "2001-29-09",
+    "ip": "162.136.161.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest medical her full item peace order discuss. Southern think discussion sister hair be.\nCell growth whom whatever. Month if be. Though western reflect.\nPlant few on list. Serve arm bit baby.",
+        "bio": "Though white sea maybe general room century. Will able surface different head. Second control safe practice writer newspaper."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
