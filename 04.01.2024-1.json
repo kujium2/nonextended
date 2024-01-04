@@ -1,0 +1,25 @@
+{
+    "name": "Eric Nelson",
+    "age": 67,
+    "address": {
+        "street": "Joseph Prairie",
+        "city": "Lake Rebecca",
+        "state": "Idaho",
+        "zip": "71955"
+    },
+    "contact": {
+        "phone": "(250)204-3970",
+        "servicePhone": "800521942"
+    },
+    "birthday": "1958-04-09",
+    "ip": "26.39.176.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Form level indicate both hour pay other. Since boy do beautiful claim. Success clear six summer trip thus. Role consumer partner word of wait commercial.",
+        "bio": "Everybody majority agency structure late learn. Fall nature question us where. Size during create research worry poor other.\nWhile house police son. Matter hour news pattern."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
