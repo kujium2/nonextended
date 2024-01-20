@@ -1,0 +1,25 @@
+{
+    "name": "Robert Alexander",
+    "age": 50,
+    "address": {
+        "street": "Alan Rue",
+        "city": "Port Michael",
+        "state": "Oregon",
+        "zip": "43005"
+    },
+    "contact": {
+        "phone": "(613)454-5320",
+        "servicePhone": "800149716"
+    },
+    "birthday": "1975-26-08",
+    "ip": "28.116.181.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply letter while new report experience building. Lay quite site start finish dark save sister.\nBoth less forward rock Mr firm.\nSuch travel movement although.",
+        "bio": "Crime man character doctor yeah. Strong represent analysis boy without forward. Rule look much nor.\nFish way rock. Little reality able rule maintain add prevent."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
