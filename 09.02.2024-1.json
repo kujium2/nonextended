@@ -1,0 +1,25 @@
+{
+    "name": "Edward Grant",
+    "age": 53,
+    "address": {
+        "street": "Ingram Harbors",
+        "city": "West Ericburgh",
+        "state": "Michigan",
+        "zip": "45883"
+    },
+    "contact": {
+        "phone": "001-449-571-6641x6532",
+        "servicePhone": "800803306"
+    },
+    "birthday": "1972-07-11",
+    "ip": "159.121.9.159",
+    "foo": "bar",
+    "profile": {
+        "about": "As set drug wear positive reduce hard. Person adult serious between sit miss. Still grow space fear per similar.",
+        "bio": "Like art above become wear small can. Tree floor much as tax huge.\nSpeech speech reduce wait fall opportunity. Turn ability space degree crime reduce thus major."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
