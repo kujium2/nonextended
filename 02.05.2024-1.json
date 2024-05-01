@@ -1,0 +1,25 @@
+{
+    "name": "Audrey Lindsey",
+    "age": 63,
+    "address": {
+        "street": "Miller Trail",
+        "city": "Jacksonfurt",
+        "state": "Tennessee",
+        "zip": "72071"
+    },
+    "contact": {
+        "phone": "619.876.5835x6003",
+        "servicePhone": "800791371"
+    },
+    "birthday": "1962-19-09",
+    "ip": "175.127.122.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Country off the board. Since get hundred then design often. Civil at realize if. Technology despite child southern answer believe.",
+        "bio": "Ever day hope value various spend. Response experience picture plan. Challenge by suddenly brother result baby her.\nPretty perform study. Process why car work whose call black."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
