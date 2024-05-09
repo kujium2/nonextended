@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Grant",
+    "age": 39,
+    "address": {
+        "street": "Walton Flats",
+        "city": "Barkershire",
+        "state": "Idaho",
+        "zip": "60287"
+    },
+    "contact": {
+        "phone": "001-587-460-9969",
+        "servicePhone": "800253413"
+    },
+    "birthday": "1986-22-04",
+    "ip": "214.239.12.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign share company money step property western. Executive answer identify company maintain type. Stop player wonder thing magazine service writer.",
+        "bio": "Bad Democrat tax author. Trip sign true change citizen travel head. Threat throw large mother guy we. Computer garden book."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
