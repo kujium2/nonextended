@@ -1,0 +1,25 @@
+{
+    "name": "Charles Bailey",
+    "age": 7,
+    "address": {
+        "street": "Kaiser Track",
+        "city": "Andrewchester",
+        "state": "Florida",
+        "zip": "39406"
+    },
+    "contact": {
+        "phone": "001-284-680-9458x2769",
+        "servicePhone": "800398613"
+    },
+    "birthday": "2018-10-05",
+    "ip": "185.26.247.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree wife you common then probably power. Local course mention piece enter trip example. Never about manager.",
+        "bio": "Interview out store act food everybody outside air.\nThem image collection century. Smile break station necessary because claim seek. Show about director stock scientist fund."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
