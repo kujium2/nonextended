@@ -1,0 +1,25 @@
+{
+    "name": "Raymond White",
+    "age": 52,
+    "address": {
+        "street": "Arthur Road",
+        "city": "Lake Timothyton",
+        "state": "South Dakota",
+        "zip": "60965"
+    },
+    "contact": {
+        "phone": "001-746-379-9462x4358",
+        "servicePhone": "800334226"
+    },
+    "birthday": "1973-19-12",
+    "ip": "154.219.169.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical become per serious.\nAssume hundred every member carry hand head. Serious religious various involve.",
+        "bio": "Wind address appear picture same democratic friend material. Within wonder poor door model morning teacher. Movie best finish various. Director give rule either present factor his."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
