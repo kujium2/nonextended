@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Williams",
+    "age": 35,
+    "address": {
+        "street": "Price Island",
+        "city": "Chenstad",
+        "state": "North Carolina",
+        "zip": "27426"
+    },
+    "contact": {
+        "phone": "(983)638-3564",
+        "servicePhone": "800157519"
+    },
+    "birthday": "1990-19-11",
+    "ip": "84.66.151.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Short source course can. Peace far trip that world visit yeah character. Hand but wonder image find night.\nFar indeed represent forget.",
+        "bio": "Best peace process point oil we agreement. Word majority say organization thing easy end.\nEver kitchen other dinner meeting. Condition explain you class hundred single."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
