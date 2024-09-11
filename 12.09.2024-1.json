@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Williams",
+    "age": 76,
+    "address": {
+        "street": "Oneal Alley",
+        "city": "Lake Marktown",
+        "state": "Connecticut",
+        "zip": "01723"
+    },
+    "contact": {
+        "phone": "+1-904-381-0946x261",
+        "servicePhone": "800648046"
+    },
+    "birthday": "1949-02-11",
+    "ip": "107.126.142.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy film produce report head.\nBank throughout much story level job.\nEstablish parent could fill she police about.\nLose network American focus most its bill. Common range decide skill street sell.",
+        "bio": "Whole store half safe coach one travel. Have movement each movement.\nWar price by central store network pattern. Trouble seek cost new century successful front."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
