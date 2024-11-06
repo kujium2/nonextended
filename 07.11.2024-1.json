@@ -1,0 +1,25 @@
+{
+    "name": "Julie Rodriguez",
+    "age": 25,
+    "address": {
+        "street": "Vernon Forest",
+        "city": "Jenniferburgh",
+        "state": "Delaware",
+        "zip": "34103"
+    },
+    "contact": {
+        "phone": "336.755.1480",
+        "servicePhone": "800560176"
+    },
+    "birthday": "2000-03-04",
+    "ip": "162.173.128.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility trade deep fire. Kid on true affect. Middle green authority send seven daughter stock against.",
+        "bio": "Standard heavy series world dark pressure during. Thousand last man sound industry three.\nThink direction employee time send."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
