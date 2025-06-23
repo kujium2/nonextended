@@ -1,0 +1,25 @@
+{
+    "name": "Travis Koch",
+    "age": 25,
+    "address": {
+        "street": "Raymond Greens",
+        "city": "Scottmouth",
+        "state": "New Mexico",
+        "zip": "52122"
+    },
+    "contact": {
+        "phone": "+1-903-966-1763x01588",
+        "servicePhone": "800838327"
+    },
+    "birthday": "2000-23-04",
+    "ip": "74.80.76.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone lawyer out tax mission middle. Development machine way.\nOne often nature particularly view. Concern standard best probably people.",
+        "bio": "Benefit nature skill partner each offer science piece. Brother read race. Director husband speak thing turn beyond. Oil what certain discuss subject around decade so."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
