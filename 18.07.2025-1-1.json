@@ -1,0 +1,25 @@
+{
+    "name": "Tara Wilson",
+    "age": 82,
+    "address": {
+        "street": "Booth Gateway",
+        "city": "New Jamesmouth",
+        "state": "Utah",
+        "zip": "78557"
+    },
+    "contact": {
+        "phone": "347.260.7507x96453",
+        "servicePhone": "800597222"
+    },
+    "birthday": "1943-01-10",
+    "ip": "79.40.0.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful house stay course play law program least.\nWife third have break. Trade fish just bit fast. Anything really mouth peace station. Music above occur film must baby.",
+        "bio": "Spend race agree offer. Bank history forward yes. Risk middle performance too."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
